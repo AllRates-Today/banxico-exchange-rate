@@ -32,14 +32,14 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-11-20 by Banco de México — 4 rates. Updated 2026-11-21.</summary>
+<summary>Table as text: published 2026-11-23 by Banco de México — 4 rates. Updated 2026-11-23.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| EUR | MXN | informational | 20.8452 |
-| JPY | MXN | informational | 0.1198 |
-| USD | MXN | close | 19.1631 |
-| USD | MXN | reference | 19.0228 |
+| EUR | MXN | informational | 21.0065 |
+| JPY | MXN | informational | 0.1205 |
+| USD | MXN | close | 19.17 |
+| USD | MXN | reference | 19.1648 |
 
 </details>
 
@@ -310,7 +310,7 @@ Need the whole archive rather than an API call? The same official tables are mir
 
 - **Website:** [allratestoday.com](https://allratestoday.com)
 - [Banco de México rates page](https://allratestoday.com/central-bank-rates-api/banxico/) — live table, publication cadence, FAQ
-- [All central bank sources](https://allratestoday.com/central-bank-rates-api/) · [Full list of 130+ central banks and tax authorities](https://allratestoday.com/central-bank-rates-api/institutions/) — one API, the same response shape for every source
+- [All central bank sources](https://allratestoday.com/central-bank-rates-api/) · [Full list of 120+ central banks and 50+ tax authorities](https://allratestoday.com/central-bank-rates-api/institutions/) — one API, the same response shape for every source
 - [Download central bank rates](https://allratestoday.com/download-central-bank-rates/) — every bank's latest table and history as Excel, CSV or JSON
 - [Bank Exchange Rate API](https://allratestoday.com/bank-exchange-rate-api/) — live buy and sell rates from 1,200+ commercial banks in 120+ countries · [npm](https://www.npmjs.com/package/bank-exchange-rates) · [GitHub](https://github.com/AllRates-Today/bank-exchange-rates)
 - [Package docs on the site](https://allratestoday.com/docs/sdk/banxico-exchange-rate/) · [ERP integration guides](https://allratestoday.com/docs/integrations/)
