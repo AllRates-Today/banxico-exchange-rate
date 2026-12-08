@@ -32,14 +32,14 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-04 by Banco de México — 4 rates. Updated 2026-12-05.</summary>
+<summary>Table as text: published 2026-12-07 by Banco de México — 4 rates. Updated 2026-12-08.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| EUR | MXN | informational | 21.3349 |
-| JPY | MXN | informational | 0.1226 |
-| USD | MXN | close | 19.8098 |
-| USD | MXN | reference | 19.7427 |
+| EUR | MXN | informational | 21.5438 |
+| JPY | MXN | informational | 0.1236 |
+| USD | MXN | close | 19.8246 |
+| USD | MXN | reference | 19.8195 |
 
 </details>
 
