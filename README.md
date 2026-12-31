@@ -32,14 +32,15 @@ The image is rendered live, so it follows the central bank's publications on npm
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-30 by Banco de México — 4 rates. Updated 2026-12-30.</summary>
+<summary>Table as text: published 2026-12-31 by Banco de México — 5 rates. Updated 2026-12-31.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| EUR | MXN | informational | 21.2191 |
-| JPY | MXN | informational | 0.1231 |
-| USD | MXN | close | 20.031 |
-| USD | MXN | reference | 20.0067 |
+| CAD | MXN | informational | 13.8696 |
+| EUR | MXN | informational | 21.2093 |
+| JPY | MXN | informational | 0.1233 |
+| USD | MXN | close | 20.0453 |
+| USD | MXN | reference | 20.0343 |
 
 </details>
 
